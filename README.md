@@ -6,29 +6,24 @@ I'm a Computer Science student at Adelaide University, majoring in Artificial In
 
 ## Projects
 
-**Data**
-- [sql-bookstore-analytics](https://github.com/YazanAlshareef/sql-bookstore-analytics): bookstore database in SQLite, 20 business questions answered in SQL, synthetic data.
-- [excel-sales-dashboard](https://github.com/YazanAlshareef/excel-sales-dashboard): messy retail data cleaned and turned into a one-page KPI dashboard with dropdown filters.
-- [excel-automation-scripts](https://github.com/YazanAlshareef/excel-automation-scripts): five Python scripts for common Excel chores, with tests.
-- [csv-doctor](https://github.com/YazanAlshareef/csv-doctor): command line tool that finds problems in a messy CSV, writes a report and a cleaned copy.
+Some repos call a model and were never run with a live API key. Each README says so.
 
-**AI**
-- [ai-invoice-extractor](https://github.com/YazanAlshareef/ai-invoice-extractor): reads invoices with Gemini, validates the output, and sends doubtful rows to review.
-- [handbook-rag-chatbot](https://github.com/YazanAlshareef/handbook-rag-chatbot): RAG app that answers from handbook pages, shows its sources, and refuses when the pages don't cover the question.
-- [rag-eval-harness](https://github.com/YazanAlshareef/rag-eval-harness): scores that RAG app on 40 eval questions and compares two configurations.
-- [sql-mcp-server](https://github.com/YazanAlshareef/sql-mcp-server): read-only MCP server for asking questions about a SQLite database.
-- [prompt-library](https://github.com/YazanAlshareef/prompt-library): five reusable prompts for data tasks.
-
-Where a README says a live model run is not done, I say so there.
-
-**Automation and tools**
-- [job-alert-automation](https://github.com/YazanAlshareef/job-alert-automation): daily job digest scored by Gemini, sent to Telegram or email.
-- [job-fit-extension](https://github.com/YazanAlshareef/job-fit-extension): Chrome extension that scores a job page against my profile.
-- [keyboard-cheatsheet](https://github.com/YazanAlshareef/keyboard-cheatsheet): searchable keyboard shortcuts page.
+- [sql-bookstore-analytics](https://github.com/YazanAlshareef/sql-bookstore-analytics): a SQLite bookstore database and 20 business questions answered in SQL. All data is synthetic.
+- [excel-sales-dashboard](https://github.com/YazanAlshareef/excel-sales-dashboard): messy retail data cleaned, then a one-page dashboard with dropdown filters.
+- [excel-automation-scripts](https://github.com/YazanAlshareef/excel-automation-scripts): five Python scripts for Excel chores like merging workbooks and dropping duplicates.
+- [csv-doctor](https://github.com/YazanAlshareef/csv-doctor): a command line tool that reports problems in a messy CSV and writes a cleaned copy.
+- [ai-invoice-extractor](https://github.com/YazanAlshareef/ai-invoice-extractor): Gemini reads invoices, the code checks the output, and doubtful rows go to a review file.
+- [handbook-rag-chatbot](https://github.com/YazanAlshareef/handbook-rag-chatbot): answers questions from handbook pages, shows its sources, and says so when the pages don't cover the question.
+- [rag-eval-harness](https://github.com/YazanAlshareef/rag-eval-harness): scores that chatbot on 40 questions and compares two setups.
+- [sql-mcp-server](https://github.com/YazanAlshareef/sql-mcp-server): a read-only MCP server for asking questions about the bookstore database.
+- [prompt-library](https://github.com/YazanAlshareef/prompt-library): five reusable prompts for data tasks and a small script that fills them in.
+- [job-alert-automation](https://github.com/YazanAlshareef/job-alert-automation): a daily job digest, scored by Gemini, sent to Telegram or email.
+- [job-fit-extension](https://github.com/YazanAlshareef/job-fit-extension): a Chrome extension that scores a job page against my profile.
+- [keyboard-cheatsheet](https://github.com/YazanAlshareef/keyboard-cheatsheet): a searchable page of keyboard shortcuts.
 
 ## Building now
 
-- **BridgeKnowledge**: a full-stack web app for school listings, application tracking, and an AI assistant that falls back to a second model if the first fails.
+- **BridgeKnowledge**: a full-stack web app I'm building for school listings, application tracking, and an AI assistant that falls back to a second model if the first fails.
 
 Earlier work includes a [Pokemon game in C++](https://github.com/YazanAlshareef/CPP-pokimone-game) for a uni course, a bilingual Quran memorization tracker, and BlindSpot, a machine learning study of solar glare and crash severity.
 
