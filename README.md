@@ -25,7 +25,7 @@ Some repos call a model and were never run with a live API key. Each README says
 
 - **[BridgeKnowledge](https://github.com/YazanAlshareef/bridgeknowledge)** ([live site](https://bridgeknowledge-nine.vercel.app/)): a full-stack web app I'm building for school listings, application tracking, and an AI assistant that falls back to a second model if the first fails.
 
-Earlier work includes a [Pokemon game in C++](https://github.com/YazanAlshareef/CPP-pokimone-game) for a uni course, a bilingual Quran memorization tracker ([repo](https://github.com/YazanAlshareef/Hafiz_alquran), [live demo](https://quran-henna-psi.vercel.app)), and BlindSpot, a machine learning study of solar glare and crash severity.
+Earlier work includes a [Pokemon game in C++](https://github.com/YazanAlshareef/pokemon-game) for a uni course, a bilingual Quran memorization tracker ([repo](https://github.com/YazanAlshareef/Hafiz_alquran), [live demo](https://quran-henna-psi.vercel.app)), and BlindSpot, a machine learning study of solar glare and crash severity.
 
 ## Skills
 
